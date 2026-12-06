@@ -154,7 +154,7 @@
     "language-tags": "^1.0.9",
     "levn": "^0.4.1",
     "lightningcss": "^1.32.0",
-    "lightningcss-win32-x64-msvc": "^1.32.0",
+
     "locate-path": "^6.0.0",
     "loose-envify": "^1.4.0",
     "lru-cache": "^5.1.1",
